@@ -1,0 +1,144 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Only release sources belong at the repository root.
+/*
+!/.env.example
+!/.gitattributes
+!/.gitignore
+!/AGENTS.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/README.md
+!/components.json
+!/docs/
+!/drizzle.config.ts
+!/eslint.config.mjs
+!/next.config.ts
+!/package.json
+!/pnpm-lock.yaml
+!/pnpm-workspace.yaml
+!/postcss.config.mjs
+!/public/
+!/scripts/
+!/src/
+!/tests/
+!/tsconfig.json
+
+# Exports and archives
+*.sql
+*.csv
+*.tsv
+*.ods
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.zip
+*.7z
+*.rar
+*.tar
+*.tgz
+*.gz
+*.bz2
+*.xz
+/public/templates/
+!/src/db/migrations/**/*.sql
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local environment files. Only the reviewed root template is public.
+.env*
+*.env
+*.env.*
+!/.env.example
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Ckayfol Momentum - private runtime data
+data/
+uploads/
+attachments/
+backups/
+logs/
+storage/
+dumps/
+exports/
+!/src/app/api/attachments/
+!/src/components/attachments/
+.ckayfol-storage-provider.json
+
+# Databases and backups
+/.legacy-migrations/
+/.legacy-maintenance/
+.ckayfol-db-init-*/
+.ckayfol-db-upgrade-*/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.sql.*
+*.dump
+*.dump.*
+*.dmp
+*.bak
+*.backup
+
+# Credentials
+secrets/
+.aws/
+.npmrc
+.netrc
+.pypirc
+.git-credentials
+credentials.json
+credentials.local.json
+secrets.json
+secrets.yml
+secrets.yaml
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Local IDE settings
+/.vscode/
+/.idea/
+
+Ckayfol_Momentum_Handoff*.md

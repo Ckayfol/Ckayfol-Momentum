@@ -1,0 +1,2 @@
+# Drizzle hashes the migration SQL bytes. Keep hashes stable across platforms.
+src/db/migrations/**/*.sql text eol=lf
